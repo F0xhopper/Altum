@@ -1,0 +1,12 @@
+{
+  "title": "altum",
+  "year": "2026",
+  "order": 80,
+  "summary": "a minimalist cli deep work companion for the terminal. no noise, just you, a timer, and the work.",
+  "outcome": "a timer, a log, and nothing else",
+  "stack": ["go", "bubbletea", "sqlite"],
+  "cover": {
+    "src": "cover.webp",
+    "alt": "altum report in the terminal: sessions, hours, ratings, best days"
+  }
+}
