@@ -1,7 +1,7 @@
 {
   "title": "altum",
   "year": "2026",
-  "order": 80,
+  "order": 110,
   "summary": "a minimalist cli deep work companion for the terminal. no noise, just you, a timer, and the work.",
   "outcome": "a timer, a log, and nothing else",
   "stack": ["go", "bubbletea", "sqlite"],
